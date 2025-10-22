@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edura — AI yordamchi ta'lim platformasi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="assets/logo.png" alt="Edura logotipi">
+            <h1>Edura</h1>
+        </div>
+        <nav>
+            <a href="#home">Bosh sahifa</a>
+            <a href="#fans">Fanlar</a>
+            <a href="#chat">AI yordamchi</a>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <h2>Sun’iy intellekt yordamida o‘rganish yangi bosqichda</h2>
+        <p>Edura sizga bilimni tez, samarali va qiziqarli tarzda o‘rganishga yordam beradi.</p>
+        <button onclick="scrollToSection('fans')">Boshlash</button>
+    </section>
+
+    <section id="fans" class="subjects">
+        <h2>Fan tanlang</h2>
+        <div class="subject-list">
+            <div class="subject" onclick="selectSubject('matematika')">📘 Matematika</div>
+            <div class="subject" onclick="selectSubject('ingliz')">📗 Ingliz tili</div>
+            <div class="subject" onclick="selectSubject('informatika')">💻 Informatika</div>
+        </div>
+    </section>
+
+    <section id="chat" class="chat-section">
+        <h2>AI yordamchi</h2>
+        <div id="chat-box" class="chat-box">
+            <div class="message bot">Assalomu alaykum! Qaysi fanda yordam kerak?</div>
+        </div>
+        <div class="chat-input">
+            <input type="text" id="user-input" placeholder="Savolingizni yozing..." onkeypress="handleKeyPress(event)">
+            <button onclick="sendMessage()">Yuborish</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Edura — Sun’iy intellekt yordamchi ta’lim platformasi</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
